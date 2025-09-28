@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="../static/css/beautiful.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        header h1 {
+            font-size: 24px;
+            color: #333;
+        }
+        .internship-card {
+            background: #f1f1f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .feedback-options, .reason-selector, .open-text-box, .voice-feedback {
+            margin-bottom: 20px;
+        }
+        .feedback-btn {
+            display: inline-block;
+            margin: 5px;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: #fff;
+            cursor: pointer;
+        }
+        .feedback-btn:hover {
+            background-color: #0056b3;
+        }
+        .star-rating span {
+            font-size: 20px;
+            cursor: pointer;
+            color: #ffd700;
+        }
+        textarea {
+            width: 100%;
+            height: 80px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+        }
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #28a745;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .submit-btn:hover {
+            background-color: #218838;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Help us improve your recommendations</h1>
+        </header>
+
+        <section class="feedback-section">
+            <div class="internship-card">
+                <h2>Internship Title: Graphic Design Intern</h2>
+                <p>Company: XYZ Pvt Ltd</p>
+            </div>
+
+            <div class="feedback-options">
+                <p>Was this recommendation useful?</p>
+                <button class="feedback-btn">👍 Yes</button>
+                <button class="feedback-btn">👎 No</button>
+
+                <p>⭐ Rate usefulness:</p>
+                <div class="star-rating">
+                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                </div>
+
+                <p>Would you apply to similar internships again?</p>
+                <button class="feedback-btn">Yes</button>
+                <button class="feedback-btn">No</button>
+            </div>
+
+            <div class="reason-selector">
+                <p>Why not relevant? (Choose one or more)</p>
+                <label><input type="checkbox"> Not my skills</label>
+                <label><input type="checkbox"> Wrong location</label>
+                <label><input type="checkbox"> Low stipend</label>
+                <label><input type="checkbox"> Not verified</label>
+                <label><input type="checkbox"> Wrong timing</label>
+                <label><input type="checkbox"> Other: <input type="text" placeholder="Specify"></label>
+            </div>
+
+            <div class="open-text-box">
+                <p>Your suggestion (optional):</p>
+                <textarea placeholder="Add your suggestion here..."></textarea>
+            </div>
+
+            <div class="voice-feedback">
+                <p>🎤 Voice Feedback Option</p>
+                <button class="feedback-btn">Record Voice</button>
+            </div>
+
+            <button class="submit-btn">Submit Feedback</button>
+        </section>
+
+        <footer>
+            <p>✅ Thanks! Your input will improve your future matches.</p>
+        </footer>
+    </div>
+</body>
+</html>
